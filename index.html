@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Hangman Game</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page">
+    <div class="page-overlay"></div>
+
+    <div class="card">
+      <h1 class="title">HANGMAN GAME</h1>
+
+      <div class="game-modal hidden">
+        <div class="modal-content">
+          <img src="" class="modal-image" alt="Result" />
+          <h4 class="modal-heading">Result Heading</h4>
+
+          <p class="modal-text">The correct word was: <b></b></p>
+          <button class="btn play-again">Play Again</button>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="game-box">
+          <ul class="word-display"></ul>
+        </div>
+
+        <h4 class="hint-text">Hint: <b></b></h4>
+        <h4 class="guess-text">Incorrect Guess: <b>0 / 6</b></h4>
+      </div>
+
+      <div class="keyboard"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
